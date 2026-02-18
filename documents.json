@@ -1,0 +1,62 @@
+[
+  {
+    "id": 0,
+    "content": "Artificial Intelligence and machine learning continue to revolutionize multiple industries. Recent breakthroughs in large language models have demonstrated unprecedented capabilities in natural language understanding and generation, enabling applications from chatbots to code generation tools.",
+    "source": "article_001",
+    "title": "AI breakthroughs reshape technology landscape"
+  },
+  {
+    "id": 1,
+    "content": "Climate scientists report alarming trends in global temperature increases. New data from satellite observations and ground stations show that 2024 may become the warmest year on record. Experts emphasize the need for immediate action on carbon emissions reduction.",
+    "source": "article_002",
+    "title": "Climate crisis accelerates globally"
+  },
+  {
+    "id": 2,
+    "content": "The cryptocurrency market experienced significant volatility this week as Bitcoin surged past previous resistance levels. Analysts attribute the movement to institutional investment interest and regulatory clarity developments. Altcoins followed with mixed performance.",
+    "source": "article_003",
+    "title": "Bitcoin reaches new highs amid market rally"
+  },
+  {
+    "id": 3,
+    "content": "Major tech companies announced significant investments in renewable energy infrastructure. Google, Amazon, and Microsoft are leading the charge with solar and wind farm projects. These initiatives aim to achieve carbon neutrality by 2030.",
+    "source": "article_004",
+    "title": "Tech giants commit to clean energy"
+  },
+  {
+    "id": 4,
+    "content": "Healthcare systems worldwide are adopting AI-powered diagnostic tools that improve accuracy and reduce patient wait times. Hospitals report 30% efficiency gains in radiology departments after implementing machine learning systems for image analysis.",
+    "source": "article_005",
+    "title": "AI transforms medical diagnostics"
+  },
+  {
+    "id": 5,
+    "content": "The education sector faces disruption from AI tutoring systems that provide personalized learning experiences. A recent study shows students using AI tutors improved their test scores by an average of 15 percentage points compared to traditional methods.",
+    "source": "article_006",
+    "title": "Personalized AI education reshapes learning"
+  },
+  {
+    "id": 6,
+    "content": "Cybersecurity threats escalate as hackers increasingly target critical infrastructure. New ransomware variants have affected hospitals, power grids, and water treatment facilities. Security experts recommend immediate patching and network segmentation.",
+    "source": "article_007",
+    "title": "Ransomware attacks target critical infrastructure"
+  },
+  {
+    "id": 7,
+    "content": "Electric vehicles continue gaining market share as battery technology improves and charging infrastructure expands. Tesla's latest quarter shows a 40% increase in vehicle deliveries. Traditional automakers are accelerating their EV transition plans.",
+    "source": "article_008",
+    "title": "Electric vehicle adoption accelerates"
+  },
+  {
+    "id": 8,
+    "content": "Space exploration reaches new milestones as private companies compete with government agencies. SpaceX successfully completed another Starship test flight, advancing plans for lunar and Mars missions. International collaboration in space science increases.",
+    "source": "article_009",
+    "title": "Private space industry accelerates innovation"
+  },
+  {
+    "id": 9,
+    "content": "Quantum computing researchers announce breakthrough in error correction, bringing practical quantum computers closer to reality. Scientists achieved previously unattainable levels of quantum state stability, opening possibilities for quantum advantage in specific applications.",
+    "source": "article_010",
+    "title": "Quantum computing breakthrough achieved"
+  }
+]
